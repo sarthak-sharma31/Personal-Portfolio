@@ -78,9 +78,6 @@ http://localhost:3000
 
 ## 🎥 Project Demo Video
 
-Add your demo video link here:
-
-
 https://github.com/user-attachments/assets/8384af24-c3e1-446a-b358-edb6a9f593ed
 
 
