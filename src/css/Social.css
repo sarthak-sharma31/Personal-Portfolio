@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&family=Barlow:wght@300;400;600&display=swap');
+
+.socials-section {
+  padding: 5rem 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative bg glow */
+.socials-section::before {
+  content: '';
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(232, 140, 42, 0.05) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.socials-heading {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: #ffffff;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.3rem;
+}
+
+.socials-subheading {
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  color: #e88c2a;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 3.5rem;
+}
+
+.socials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: #1a1a1a;
+  border: 1px solid #222;
+  border-radius: 14px;
+  padding: 1.3rem 1.5rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.3s, transform 0.3s, background 0.3s;
+  animation: fadeSlideUp 0.7s ease both;
+  animation-delay: var(--card-delay, 0s);
+  position: relative;
+  overflow: hidden;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Sweep hover bg */
+.social-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(232, 140, 42, 0.06) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.social-card:hover::before {
+  opacity: 1;
+}
+
+.social-card:hover {
+  border-color: #e88c2a;
+  transform: translateY(-4px);
+}
+
+.social-icon-wrap {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: rgba(232, 140, 42, 0.1);
+  border: 1px solid rgba(232, 140, 42, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e88c2a;
+  flex-shrink: 0;
+  transition: background 0.3s, border-color 0.3s, transform 0.3s;
+}
+
+.social-card:hover .social-icon-wrap {
+  background: rgba(232, 140, 42, 0.18);
+  border-color: #e88c2a;
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.social-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.social-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  color: #ffffff;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  margin-bottom: 0.2rem;
+}
+
+.social-handle {
+  font-size: 0.68rem;
+  color: #e88c2a;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.4rem;
+}
+
+.social-desc {
+  font-size: 0.78rem;
+  color: #666;
+  font-weight: 300;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.social-arrow {
+  color: #333;
+  transition: color 0.3s, transform 0.3s;
+  flex-shrink: 0;
+}
+
+.social-card:hover .social-arrow {
+  color: #e88c2a;
+  transform: translate(3px, -3px);
+}
+
+/* CTA bottom */
+.socials-cta {
+  margin-top: 3.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, #e88c2a, transparent);
+}
+
+.cta-text {
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  color: #555;
+  font-weight: 400;
+}

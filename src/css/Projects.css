@@ -1,0 +1,344 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&family=Barlow:wght@300;400;600&display=swap');
+
+.projects-section {
+  padding: 5rem 4rem;
+}
+
+.projects-heading {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: #ffffff;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.3rem;
+}
+
+.projects-subheading {
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  color: #e88c2a;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 3.5rem;
+}
+
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── ROW: number + card side by side ── */
+.project-row {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  align-items: flex-start;
+  gap: 1.5rem;
+  animation: fadeSlideUp 0.7s ease both;
+  animation-delay: var(--row-delay, 0s);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Number badge */
+.project-number {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #e88c2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  color: #111;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+  margin-top: 0.6rem;
+  box-shadow: 0 0 20px rgba(232, 140, 42, 0.25);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.project-row:hover .project-number {
+  transform: scale(1.08);
+  box-shadow: 0 0 32px rgba(232, 140, 42, 0.45);
+}
+
+/* Card */
+.project-card {
+  background: #1a1a1a;
+  border: 1px solid #222;
+  border-radius: 14px;
+  padding: 1.5rem 1.8rem;
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.project-card:hover {
+  border-color: #e88c2a;
+  transform: translateX(6px);
+}
+
+.project-title {
+  font-family: 'Barlow', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+}
+
+.project-company {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #e88c2a;
+  font-weight: 400;
+  margin-bottom: 0.8rem;
+}
+
+.project-desc {
+  font-size: 0.85rem;
+  color: #888;
+  line-height: 1.7;
+  font-weight: 300;
+  margin-bottom: 1.1rem;
+}
+
+.skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  color: #e88c2a;
+  background: rgba(232, 140, 42, 0.1);
+  border: 1px solid rgba(232, 140, 42, 0.25);
+  padding: 0.28rem 0.8rem;
+  border-radius: 999px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.skill-tag:hover {
+  background: rgba(232, 140, 42, 0.2);
+  border-color: #e88c2a;
+}
+
+/* ────────────────────────────────────
+           RESPONSIVE BREAKPOINTS
+        ──────────────────────────────────── */
+
+/* Tablet landscape (≤1024px) */
+@media (max-width: 1024px) {
+  .projects-section {
+    padding: 4rem 2.5rem;
+  }
+
+  .projects-list {
+    max-width: 100%;
+  }
+}
+
+/* Tablet portrait (≤768px) */
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .projects-subheading {
+    margin-bottom: 2.5rem;
+  }
+
+  .project-row {
+    grid-template-columns: 52px 1fr;
+    gap: 1rem;
+  }
+
+  .project-number {
+    width: 44px;
+    height: 44px;
+    font-size: 1.1rem;
+    margin-top: 0.8rem;
+  }
+
+  .project-card {
+    padding: 1.2rem 1.4rem;
+  }
+
+  /* Disable slide-right on hover — looks odd on touch */
+  .project-card:hover {
+    transform: none;
+  }
+}
+
+/* Mobile (≤480px) */
+@media (max-width: 480px) {
+  .projects-section {
+    padding: 3rem 1rem;
+  }
+
+  /* Stack number ON TOP of card instead of side by side */
+  .project-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  /* Number sits inline in the card header area */
+  .project-number {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+    margin-top: 0;
+    /* Align left */
+    margin-bottom: 0.2rem;
+  }
+
+  /* Re-layout: badge floats left, text wraps right */
+  .project-row {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .project-card {
+    padding: 1rem 1.1rem;
+    border-radius: 12px;
+  }
+
+  /* Put badge inside card on mobile for compact look */
+  .project-card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .project-title {
+    font-size: 0.97rem;
+    margin-bottom: 0;
+  }
+
+  .project-desc {
+    font-size: 0.8rem;
+  }
+
+  .skill-tag {
+    font-size: 0.6rem;
+    padding: 0.24rem 0.65rem;
+  }
+
+  .projects-subheading {
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    margin-bottom: 2rem;
+  }
+}
+
+.project-card-link {
+  text-decoration: none;
+  display: block;
+  color: inherit;
+  position: relative;
+}
+
+.project-link-arrow {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.8rem;
+  color: #333;
+  transition: color 0.3s, transform 0.3s;
+  flex-shrink: 0;
+}
+
+.project-card-link:hover .project-link-arrow {
+  color: #e88c2a;
+  transform: translate(3px, -3px);
+}
+
+.project-card-link:hover .project-card {
+  border-color: #e88c2a;
+  transform: translateX(6px);
+}
+
+@media (max-width: 768px) {
+  .project-card-link:hover .project-card {
+    transform: none;
+  }
+}
+
+/* ── SHOW MORE / LESS BUTTON ── */
+.projects-toggle-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  position: relative;
+}
+
+/* Fade-out gradient above button when collapsed */
+.projects-toggle-wrap::before {
+  content: '';
+  display: var(--fade-display, none);
+  position: absolute;
+  top: -80px;
+  left: 0;
+  right: 0;
+  height: 80px;
+  pointer-events: none;
+}
+
+.projects-toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  color: #111;
+  background: #e88c2a;
+  border: none;
+  cursor: pointer;
+  padding: 0.65rem 1.8rem;
+  border-radius: 999px;
+  transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+  box-shadow: 0 0 20px rgba(232, 140, 42, 0.2);
+}
+
+.projects-toggle-btn:hover {
+  background: #f9a94a;
+  transform: translateY(-2px);
+  box-shadow: 0 0 28px rgba(232, 140, 42, 0.35);
+}
+
+.projects-toggle-btn:active {
+  transform: translateY(0);
+}
+
+.projects-toggle-btn svg {
+  transition: transform 0.35s ease;
+  flex-shrink: 0;
+}
+
+.projects-toggle-btn.open svg {
+  transform: rotate(180deg);
+}
+
+.projects-count {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  color: #444;
+}
+
+.projects-count span {
+  color: #e88c2a;
+}

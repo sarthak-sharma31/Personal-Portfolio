@@ -1,0 +1,341 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&family=Barlow:wght@300;400;600&display=swap');
+
+.skills-section {
+    background: #111111;
+    padding: 5rem 4rem;
+    font-family: 'Barlow', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+.skills-section::before {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    right: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(232, 140, 42, 0.04) 0%, transparent 65%);
+    pointer-events: none;
+}
+
+.skills-heading {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: #ffffff;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.3rem;
+}
+
+.skills-subheading {
+    font-size: 0.78rem;
+    letter-spacing: 0.2em;
+    color: #e88c2a;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+}
+
+/* ── TWO-COLUMN LAYOUT ── */
+.skills-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+/* ── TABS ── */
+.skills-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #222;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.skills-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.skills-tab {
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    font-weight: 600;
+    color: #555;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.6rem 1.2rem;
+    position: relative;
+    transition: color 0.25s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.skills-tab::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #e88c2a;
+    transform: scaleX(0);
+    transition: transform 0.25s ease;
+}
+
+.skills-tab.active {
+    color: #e88c2a;
+}
+
+.skills-tab.active::after {
+    transform: scaleX(1);
+}
+
+.skills-tab:hover {
+    color: #ccc;
+}
+
+/* ── SKILL BARS ── */
+.skill-bar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+
+.skill-bar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+
+.skill-bar-name {
+    font-size: 0.82rem;
+    color: #ccc;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+}
+
+.skill-bar-pct {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.9rem;
+    color: #e88c2a;
+    letter-spacing: 0.05em;
+}
+
+.skill-track {
+    height: 3px;
+    background: #222;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    height: 100%;
+    background: linear-gradient(to right, #e88c2a, #f9a94a);
+    border-radius: 3px;
+    width: 0%;
+    animation: fillSkill 1s ease forwards;
+    animation-delay: var(--delay, 0s);
+}
+
+@keyframes fillSkill {
+    to {
+        width: var(--w);
+    }
+}
+
+/* ── TAG CLOUD ── */
+.skills-stack-title {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    color: #555;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.skills-tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    font-weight: 600;
+    color: #ccc;
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    transition: color 0.25s, border-color 0.25s, background 0.25s, transform 0.25s;
+    cursor: default;
+    animation: popIn 0.5s ease both;
+    animation-delay: var(--tag-delay, 0s);
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.skills-tag:hover {
+    color: #e88c2a;
+    border-color: #e88c2a;
+    background: rgba(232, 140, 42, 0.08);
+    transform: translateY(-2px);
+}
+
+/* ── STATS ROW ── */
+.skills-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 4rem;
+    border-top: 1px solid #1e1e1e;
+    padding-top: 3rem;
+}
+
+.stat-box {
+    text-align: center;
+    animation: fadeSlideUp 0.7s ease both;
+    animation-delay: var(--stat-delay, 0s);
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    color: #e88c2a;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    margin-bottom: 0.3rem;
+}
+
+.stat-plus {
+    color: #fff;
+}
+
+.stat-desc {
+    font-size: clamp(0.58rem, 1.1vw, 0.7rem);
+    letter-spacing: 0.15em;
+    color: #555;
+    font-weight: 400;
+}
+
+/* ────────────────────────────────────
+           RESPONSIVE BREAKPOINTS
+        ──────────────────────────────────── */
+
+/* Tablet landscape (≤1024px) */
+@media (max-width: 1024px) {
+    .skills-section {
+        padding: 4rem 2.5rem;
+    }
+
+    .skills-layout {
+        gap: 2.5rem;
+        max-width: 100%;
+    }
+}
+
+/* Tablet portrait (≤768px) — stack columns */
+@media (max-width: 768px) {
+    .skills-section {
+        padding: 3.5rem 1.5rem;
+    }
+
+    .skills-layout {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .skills-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.75rem;
+    }
+
+    .stat-desc {
+        letter-spacing: 0.08em;
+    }
+}
+
+/* Mobile (≤480px) */
+@media (max-width: 480px) {
+    .skills-section {
+        padding: 3rem 1rem;
+    }
+
+    .skills-subheading {
+        font-size: 0.65rem;
+        letter-spacing: 0.15em;
+        margin-bottom: 2rem;
+    }
+
+    .skills-tab {
+        padding: 0.6rem 0.9rem;
+        font-size: 0.65rem;
+    }
+
+    .skill-bar-name {
+        font-size: 0.78rem;
+    }
+
+    /* Stats: stack vertically on very small screens */
+    .skills-stats {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        text-align: left;
+        padding-top: 2rem;
+        margin-top: 2.5rem;
+    }
+
+    .stat-box {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        text-align: left;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+        margin-bottom: 0;
+        min-width: 70px;
+    }
+
+    .stat-desc {
+        font-size: 0.65rem;
+        letter-spacing: 0.1em;
+    }
+
+    .skills-tags {
+        gap: 0.5rem;
+    }
+
+    .skills-tag {
+        font-size: 0.62rem;
+        padding: 0.4rem 0.8rem;
+    }
+}
