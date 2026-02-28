@@ -1,70 +1,88 @@
-# Getting Started with Create React App
+## 🔷 Introduction
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is my **Personal Portfolio Website** built using React.  
+It serves as a digital resume where I showcase my skills, projects, and background as a developer. The goal of this project was to create a clean, responsive, and professional web presence that represents me and my work effectively.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🛠️ Technologies Used
 
-### `npm start`
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Create React App
+- Responsive Design Principles
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ⭐ Features (What Users Can Do)
 
-### `npm test`
+- View my introduction and background
+- Explore my technical skills
+- Browse through my projects
+- Navigate smoothly between sections
+- Contact me through provided links
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ⚙️ The Process (How I Built It)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Initialized the project using Create React App.
+2. Structured the application using reusable React components.
+3. Designed each section separately (About, Skills, Projects, Experience, Socials).
+4. Applied responsive CSS styling for mobile and desktop.
+5. Organized files cleanly to maintain scalability.
+6. Tested responsiveness and layout consistency across devices.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📚 What I Learned
 
-### `npm run eject`
+- How to structure a React project professionally
+- Importance of reusable components
+- Better understanding of responsive design
+- Managing UI state efficiently
+- Writing cleaner and more maintainable frontend code
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 💻 How to Run the Project
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Prerequisites
+Make sure you have Node.js and npm installed.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Installation Steps
 
-## Learn More
+```bash
+# Clone the repository
+git clone https://github.com/sarthak-sharma31/Personal-Portfolio.git
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# Navigate into the project folder
+cd Personal-Portfolio
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# Install dependencies
+npm install
 
-### Code Splitting
+# Start the development server
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The application will run at:
 
-### Analyzing the Bundle Size
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🎥 Project Demo Video
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Add your demo video link here:
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+https://github.com/user-attachments/assets/8384af24-c3e1-446a-b358-edb6a9f593ed
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
